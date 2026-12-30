@@ -7,13 +7,26 @@ const Experience = () => {
   const { isDarkMode } = useDarkMode();
   const themeColors = useThemeColors();
   const experiences = [
-     {
+    {
+      title: "Data & System Analyst Intern",
+      company: "Direktorat Jenderal Pengelolaan Pembiayaan dan Risiko (DJPPR)",
+      location: "Jakarta, Indonesia",
+      period: "Nov 2026 - Current",
+      description: [
+        "Standardized existing user requirement documentation using a structured template, enhancing its consistency, clarity, and readability.",
+        "Developed SOP documents and process flowcharts based on step-by-step guidance, collaborating with a mentor to review and validate their accuracy.",
+        "Mapped and classified existing data based on its relevance to DJPPR, supporting more structured and accessible data organization."
+      ]
+    },
+    {
       title: "Programmer Intern",
       company: "PT Pro Sistimatika Automasi (PROSIA)",
       location: "Jakarta, Indonesia",
       period: "Feb 2025 - Feb 2026",
       description: [
-        "Worked on frontend and backend bug fixes and feature enhancements using React.js and Node.js, including database-to-UI integration and Excel export functionality. Collaborated with senior developers through Git-based workflows and code reviews.",
+        "Identified and resolved frontend and backend bugs in React.js and Node.js applications.",
+        "Implemented small-scale features and enhancements, including database-to-UI data integration and Excel export functionality.",
+        "Collaborated with senior developers through a Git feature-branch workflow, pre-deployment code reviews, and team discussions on task assignments, timeline estimates, and delivery schedules."
       ]
     }
   ];
